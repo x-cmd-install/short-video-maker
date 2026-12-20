@@ -33,7 +33,7 @@ Total: **21,905** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,543 · **Forks**: 478 · **Open issues**: 0 · **Contributors**: 4
+- **Stars**: 1,543 · **Forks**: 479 · **Open issues**: 0 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -43,12 +43,12 @@ Total: **21,905** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last180d | 2026-06-22 | 0 | 0 | 0 | 0 | 0 | 2 |
-| 360d | 2025-12-24 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last720d | 2024-12-29 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last180d | 2026-06-23 | 0 | 0 | 0 | 0 | 0 | 2 |
+| 360d | 2025-12-25 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last720d | 2024-12-30 | 0 | 0 | 0 | 0 | 0 | 124 |
 
 ## Improve this data
 
@@ -59,4 +59,4 @@ Install metadata for short-video-maker lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:20:42Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:57:48Z._
